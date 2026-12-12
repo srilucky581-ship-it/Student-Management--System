@@ -10,7 +10,7 @@ The Student Management System is a beginner-friendly project developed to manage
 - Update student information
 - Delete student records
 
-## Te## Technologies Used
+## Technologies Used
 - Java
 - ArrayList
 - Scanner
